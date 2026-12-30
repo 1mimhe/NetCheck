@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "note": "Each probe is requested directly through the active network/VPN. 'kind' controls how the HTTP response is interpreted by NetCheck.ps1.",
+  "services": [
+    {
+      "id": "antigravity",
+      "name": "Google Antigravity",
+      "category": "coding",
+      "special": "antigravity",
+      "probes": [
+        {
+          "id": "ag-web",
+          "label": "Web app / Sign-in",
+          "url": "https://antigravity.google/",
+          "kind": "gated-landing"
+        },
+        {
+          "id": "ag-api",
+          "label": "Main API (antigravity.googleapis.com)",
+          "url": "https://antigravity.googleapis.com/",
+          "kind": "gated-api"
+        },
+        {
+          "id": "ag-biz",
+          "label": "Orchestration (businessaicode.googleapis.com)",
+          "url": "https://businessaicode.googleapis.com/",
+          "kind": "gated-api"
+        },
+        {
+          "id": "ag-cloudcode",
+          "label": "Client services (cloudcode-pa.googleapis.com)",
+          "url": "https://cloudcode-pa.googleapis.com/",
+          "kind": "gated-api"
+        },
+        {
+          "id": "ag-daily",
+          "label": "Consumer endpoint (daily-cloudcode-pa.googleapis.com)",
+          "url": "https://daily-cloudcode-pa.googleapis.com/",
+          "kind": "gated-api"
+        }
+      ]
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini / AI Studio",
+      "category": "coding",
+      "probes": [
+        {
+          "id": "gem-web",
+          "label": "Gemini Web",
+          "url": "https://gemini.google.com/",
+          "kind": "gated-landing"
+        },
+        {
+          "id": "gem-studio",
+          "label": "AI Studio",
+          "url": "https://aistudio.google.com/",
+          "kind": "gated-landing"
+        },
+        {
+          "id": "gem-api",
+          "label": "Gemini API",
+          "url": "https://generativelanguage.googleapis.com/v1beta/models",
+          "kind": "google-api"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT / Codex (OpenAI)",
+      "category": "coding",
+      "probes": [
+        {
+          "id": "chatgpt-web",
+          "label": "ChatGPT Web",
+          "url": "https://chatgpt.com/",
+          "kind": "landing"
+        },
+        {
+          "id": "openai-api",
+          "label": "OpenAI API",
+          "url": "https://api.openai.com/v1/models",
+          "kind": "api"
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude / Claude Code",
+      "category": "coding",
+      "probes": [
+        {
+          "id": "claude-web",
+          "label": "Claude Web",
+          "url": "https://claude.ai/",
+          "kind": "region-landing"
+        },
+        {
+          "id": "anthropic-api",
+          "label": "Anthropic API",
+          "url": "https://api.anthropic.com/v1/messages",
+          "kind": "anthropic-api"
+        }
+      ]
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "coding",
+      "probes": [
+        {
+          "id": "cursor-api",
+          "label": "Cursor API",
+          "url": "https://api2.cursor.sh/",
+          "kind": "api"
+        },
+        {
+          "id": "cursor-web",
+          "label": "Cursor website",
+          "url": "https://cursor.com/",
+          "kind": "landing"
+        }
+      ]
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot",
+      "category": "coding",
+      "probes": [
+        {
+          "id": "copilot-api",
+          "label": "Copilot API",
+          "url": "https://api.githubcopilot.com/",
+          "kind": "api"
+        },
+        {
+          "id": "copilot-proxy",
+          "label": "Copilot Proxy",
+          "url": "https://copilot-proxy.githubusercontent.com/",
+          "kind": "api"
+        },
+        {
+          "id": "github-api",
+          "label": "GitHub API",
+          "url": "https://api.github.com/",
+          "kind": "api"
+        }
+      ]
+    },
+    {
+      "id": "grok",
+      "name": "Grok (xAI)",
+      "category": "chat",
+      "probes": [
+        {
+          "id": "grok-web",
+          "label": "Grok Web",
+          "url": "https://grok.com/",
+          "kind": "landing"
+        },
+        {
+          "id": "xai-api",
+          "label": "xAI API",
+          "url": "https://api.x.ai/v1/models",
+          "kind": "api"
+        }
+      ]
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "category": "chat",
+      "probes": [
+        {
+          "id": "pplx-web",
+          "label": "Perplexity Web",
+          "url": "https://www.perplexity.ai/",
+          "kind": "vpn-sensitive"
+        },
+        {
+          "id": "pplx-api",
+          "label": "Perplexity API",
+          "url": "https://api.perplexity.ai/",
+          "kind": "vpn-sensitive"
+        }
+      ]
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral Le Chat",
+      "category": "chat",
+      "probes": [
+        {
+          "id": "mistral-api",
+          "label": "Mistral API",
+          "url": "https://api.mistral.ai/v1/models",
+          "kind": "api"
+        },
+        {
+          "id": "mistral-web",
+          "label": "Le Chat Web",
+          "url": "https://chat.mistral.ai/",
+          "kind": "landing"
+        }
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "category": "chat",
+      "probes": [
+        {
+          "id": "deepseek-api",
+          "label": "DeepSeek API",
+          "url": "https://api.deepseek.com/models",
+          "kind": "api"
+        },
+        {
+          "id": "deepseek-web",
+          "label": "DeepSeek Chat",
+          "url": "https://chat.deepseek.com/",
+          "kind": "landing"
+        }
+      ]
+    }
+  ]
+}
