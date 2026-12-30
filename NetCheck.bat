@@ -4,8 +4,9 @@ setlocal EnableExtensions
 cd /d "%~dp0"
 
 set "DOUBLE=0"
-echo "%cmdcmdline%" | find /i "%~nx0" >nul 2>&1
-if not errorlevel 1 set "DOUBLE=1"
+rem Double-click from Explorer runs: cmd /c ""<this file>" "
+echo "%cmdcmdline%" | find /i "/c """"" >nul 2>&1
+if not errorlevel 1 if "%~1"=="" set "DOUBLE=1"
 
 set "PS=pwsh"
 where pwsh >nul 2>&1
